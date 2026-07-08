@@ -357,8 +357,8 @@ window.addEventListener('keydown', (event) => {
 });
 
 window.addEventListener('mousemove', (event) => {
-  document.documentElement.style.setProperty('--pointer-x', `${event.clientX}px`);
-  document.documentElement.style.setProperty('--pointer-y', `${event.clientY}px`);
+  document.documentElement.style.setProperty('--pointer-x', `${event.pageX}px`);
+  document.documentElement.style.setProperty('--pointer-y', `${event.pageY}px`);
 });
 
 renderApp();
